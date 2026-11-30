@@ -38,7 +38,7 @@ a {
 ## About Me
 
 Hi, I am a first-year M.S./Ph.D. student in the Graduate School of Data Science at Seoul National University, advised by Professor [Joonseok Lee](http://www.joonseok.net/home.html).
-My research is currently focused on cold-start recommdnation.
+My research is currently focused on cold-start recommendation.
 
 <span class="secondary">*(Previously, I worked on differential privacy and verifiable computation.)*</span>
 
